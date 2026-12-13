@@ -1,0 +1,11 @@
+# Private local files and internal notes
+*.pdf
+/证件照白底.jpg
+/docs/
+
+# Local OS and editor files
+.DS_Store
+**/.DS_Store
+.env
+.env.*
+*.log
