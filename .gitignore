@@ -3,6 +3,17 @@
 /证件照白底.jpg
 /docs/
 
+# Keep local sources and backups out of the public site.
+/照片素材/
+*.zip
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[hH][eE][iI][cC]
+!/assets/previews/portrait.jpg
+!/assets/previews/football.jpg
+!/assets/previews/exhibition.jpg
+!/assets/previews/planning.jpg
+
 # Local OS and editor files
 .DS_Store
 **/.DS_Store

@@ -34,11 +34,13 @@ python3 -m http.server 4173 --bind 127.0.0.1
 - `styles.css` / `theme.css`：布局、主题、响应式和动画。
 - `app.js` / `head-motion.js`：交互与人物朝向效果。
 - `assets/`：网页使用的本地素材和离线纹理。
+- `assets/previews/` 仅放公开展示图。头像宽 560 像素，校园照片宽 720 像素。发布前请移除拍摄元数据，保留原图在本地。访客仍可保存展示图。
 
 GitHub Pages 从 `main` 分支根目录发布，后续推送到 `main` 会自动更新网站。修改本地文件并检查后，在仓库目录执行：
 
 ```sh
-git add index.html content.js styles.css theme.css app.js head-motion.js theme-init.js assets README.md .gitignore .nojekyll
+git add index.html content.js styles.css theme.css app.js head-motion.js theme-init.js assets/previews README.md .gitignore .nojekyll
+git diff --cached --stat
 git commit -m "更新个人网页"
 git push origin main
 ```
