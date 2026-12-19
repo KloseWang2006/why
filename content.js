@@ -76,14 +76,27 @@ window.portfolioContent = {
       role: ['峻德书院足球队 · 队长', 'Junde College football team · Captain'],
       text: ['参与并组织球队备战，随队获得 2025 年华南理工大学“金阳光杯”足球院赛冠军，个人获得金靴奖。', 'Organized team preparations and played in the team that won SCUT’s 2025 Golden Sunshine Cup inter-college football championship. Received the Golden Boot award.'],
       tags: [['2025 院赛冠军', '2025 inter-college champions'], ['金靴奖', 'Golden Boot']],
-      icon: 'football'
+      icon: 'football',
+      photos: [
+        { src: 'assets/previews/football.jpg', width: 720, height: 480,
+          alt: ['足球场上与留学生球员同场比赛的瞬间', 'A moment on the pitch playing against an international student'],
+          caption: ['球场上的比赛瞬间', 'A moment on the pitch'] }
+      ]
     },
     {
       label: ['在镜头与文字之间', 'THROUGH WORDS & LENSES'], title: ['把城市的故事，带回校园。', 'Bringing city stories to campus.'],
       role: ['青年媒体中心 · 总负责人', 'Youth Media Center · Lead'],
       text: ['协调编辑、摄影与美编部门，策划“一日穿城”采风活动，在书院大厅推出“广州”主题展，并制作书院公众号推文。', 'Coordinated editorial, photography, and visual-design teams. Planned the “One Day Across the City” field activity, organized a Guangzhou-themed exhibition in the college hall, and produced articles for the college’s official WeChat account.'],
       tags: [['团队协作', 'Team coordination'], ['活动策划', 'Event planning']],
-      icon: 'camera'
+      icon: 'camera',
+      photos: [
+        { src: 'assets/previews/exhibition.jpg', width: 720, height: 521,
+          alt: ['书院大厅中的广州主题展览全景', 'An overview of the Guangzhou-themed exhibition in the college hall'],
+          caption: ['广州主题展 · 展览一角', 'Guangzhou exhibition · A glimpse of the exhibition'] },
+        { src: 'assets/previews/planning.jpg', width: 720, height: 497,
+          alt: ['广州主题展的策划现场照片', 'A photo from the Guangzhou exhibition planning'],
+          caption: ['广州主题展 · 策划现场', 'Guangzhou exhibition · Behind the scenes'] }
+      ]
     }
   ]
 };
